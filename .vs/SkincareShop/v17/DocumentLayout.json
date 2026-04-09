@@ -1,0 +1,1148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Florwa_Website\\SkincareShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\settings\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\migrations\\20260404162709_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\migrations\\20260404162709_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\configurations\\productvariantconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\configurations\\productvariantconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\configurations\\orderitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\data\\configurations\\couponconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\data\\configurations\\couponconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\validators\\registerdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\validators\\createproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\validators\\createproductdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\validators\\createcoupondtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\validators\\createcoupondtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\mappings\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\mappings\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\mappings\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\mappings\\orderprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\mappings\\couponprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\mappings\\couponprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\mappings\\categoryprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\mappings\\categoryprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\services\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\services\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\orders\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\orders\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\enums\\discounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\enums\\discounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\products\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\products\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\productvariant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\skincareshop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\skincareshop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\couponscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\couponscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|d:\\florwa_website\\skincareshop\\skincareshop.api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DCBB907-12D4-4F86-871E-BC688E841FA3}|SkincareShop.API\\SkincareShop.API.csproj|solutionrelative:skincareshop.api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\skincareshop.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\skincareshop.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\categories\\categorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\categories\\categorydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\coupons\\coupondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\coupons\\coupondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\cart\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\cart\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|d:\\florwa_website\\skincareshop\\skincareshop.infrastructure\\skincareshop.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{39553C66-6101-438C-90E0-70870D168FFF}|SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj|solutionrelative:skincareshop.infrastructure\\skincareshop.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|d:\\florwa_website\\skincareshop\\skincareshop.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAF6CBEE-7D1B-4882-A1F6-75A5DA473BE5}|SkincareShop.Application\\SkincareShop.Application.csproj|solutionrelative:skincareshop.application\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|d:\\florwa_website\\skincareshop\\skincareshop.domain\\entities\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C78896D2-2195-4FBE-8B5D-A8C27E554B07}|SkincareShop.Domain\\SkincareShop.Domain.csproj|solutionrelative:skincareshop.domain\\entities\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:12:00.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260404162709_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Migrations\\20260404162709_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Migrations\\20260404162709_InitialCreate.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Migrations\\20260404162709_InitialCreate.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Migrations\\20260404162709_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:27:09.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:21:23.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:22:03.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:24:50.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Services\\CurrentUserService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:24:28.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Settings\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Settings\\JwtSettings.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Settings\\JwtSettings.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Settings\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:23:53.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductVariantConfiguration.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\ProductVariantConfiguration.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\Configurations\\ProductVariantConfiguration.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\ProductVariantConfiguration.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\Configurations\\ProductVariantConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:19:15.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:18:13.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderItemConfiguration.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\Configurations\\OrderItemConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:18:51.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:18:33.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CouponConfiguration.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\CouponConfiguration.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\Data\\Configurations\\CouponConfiguration.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\Data\\Configurations\\CouponConfiguration.cs",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\Data\\Configurations\\CouponConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:19:36.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterDtoValidator.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\RegisterDtoValidator.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Validators\\RegisterDtoValidator.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\RegisterDtoValidator.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Validators\\RegisterDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:16:01.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateProductDtoValidator.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\CreateProductDtoValidator.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Validators\\CreateProductDtoValidator.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\CreateProductDtoValidator.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Validators\\CreateProductDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:16:26.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateCouponDtoValidator.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\CreateCouponDtoValidator.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Validators\\CreateCouponDtoValidator.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Validators\\CreateCouponDtoValidator.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Validators\\CreateCouponDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:16:52.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductProfile.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\ProductProfile.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Mappings\\ProductProfile.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\ProductProfile.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Mappings\\ProductProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:31:52.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderProfile.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\OrderProfile.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Mappings\\OrderProfile.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\OrderProfile.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Mappings\\OrderProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:32:13.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CouponProfile.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\CouponProfile.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Mappings\\CouponProfile.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\CouponProfile.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Mappings\\CouponProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:32:34.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryProfile.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\CategoryProfile.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Mappings\\CategoryProfile.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Mappings\\CategoryProfile.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Mappings\\CategoryProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:32:56.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:26:48.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Services\\OrderService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:28:14.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\CouponService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Services\\CouponService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\CouponService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Services\\CouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:27:53.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Services\\CartService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Services\\CartService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:27:28.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:06:10.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\IRepository.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:05:45.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\IProductService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:10:54.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\IOrderService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:13:38.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ICurrentUserService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICurrentUserService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\ICurrentUserService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICurrentUserService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\ICurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:06:29.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ICouponService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICouponService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\ICouponService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICouponService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\ICouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:13:59.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICartService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\ICartService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\ICartService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:13:14.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:10:38.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Common\\PagedResult.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Common\\PagedResult.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Common\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:10:10.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "SkincareShop.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:19:05.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "SkincareShop.API\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:19:29.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Orders\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Orders\\OrderDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Orders\\OrderDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Orders\\OrderDtos.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA9wDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:10:54.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:44:36.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:12:16.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:24:26.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:24:00.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DiscountType.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Enums\\DiscountType.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Enums\\DiscountType.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Enums\\DiscountType.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Enums\\DiscountType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:12:45.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Address.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Address.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Address.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:45:59.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProductDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Products\\ProductDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Products\\ProductDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Products\\ProductDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Products\\ProductDtos.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwFsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:10:02.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductVariant.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\ProductVariant.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\ProductVariant.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\ProductVariant.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\ProductVariant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:45:01.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:23:29.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Category.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:44:10.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Program.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Program.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Program.cs",
+              "RelativeToolTip": "SkincareShop.API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:20:13.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SkincareShop.API.csproj",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\SkincareShop.API.csproj",
+              "RelativeDocumentMoniker": "SkincareShop.API\\SkincareShop.API.csproj",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\SkincareShop.API.csproj",
+              "RelativeToolTip": "SkincareShop.API\\SkincareShop.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-04T07:46:56.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T04:40:57.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T08:11:30.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CouponsController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CouponsController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\CouponsController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\CouponsController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\CouponsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:24:45.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SkincareShop.API\\appsettings.json",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\appsettings.json",
+              "RelativeToolTip": "SkincareShop.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-04T16:26:24.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:23:09.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "BaseApiController.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\BaseApiController.cs",
+              "RelativeDocumentMoniker": "SkincareShop.API\\Controllers\\BaseApiController.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.API\\Controllers\\BaseApiController.cs",
+              "RelativeToolTip": "SkincareShop.API\\Controllers\\BaseApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T16:18:37.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SkincareShop.Domain.csproj",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\SkincareShop.Domain.csproj",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\SkincareShop.Domain.csproj",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\SkincareShop.Domain.csproj",
+              "RelativeToolTip": "SkincareShop.Domain\\SkincareShop.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-04T07:50:02.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CategoryDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Categories\\CategoryDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Categories\\CategoryDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Categories\\CategoryDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Categories\\CategoryDtos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:12:01.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CouponDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Coupons\\CouponDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Coupons\\CouponDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Coupons\\CouponDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Coupons\\CouponDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:11:38.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CartDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Cart\\CartDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Cart\\CartDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Cart\\CartDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Cart\\CartDtos.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:11:19.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeToolTip": "SkincareShop.Application\\DTOs\\Auth\\AuthDtos.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T11:09:39.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Result.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Application\\Common\\Result.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Application\\Common\\Result.cs",
+              "RelativeToolTip": "SkincareShop.Application\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:09:55.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Review.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Review.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:48:08.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Coupon.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Coupon.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Coupon.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:47:50.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:47:31.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Order.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA/wBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:47:08.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\CartItem.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\CartItem.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:46:48.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\Cart.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\Cart.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:46:28.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\ProductImage.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\ProductImage.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\ProductImage.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:45:35.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "SkincareShop.Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "SkincareShop.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T09:42:56.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "SkincareShop.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj",
+              "ToolTip": "D:\\Florwa_Website\\SkincareShop\\SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj",
+              "RelativeToolTip": "SkincareShop.Infrastructure\\SkincareShop.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-04T07:46:23.203Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
